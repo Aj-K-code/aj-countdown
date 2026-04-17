@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajith &amp; Biyona — Until We Meet Again</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+  <div id="particles"></div>
+
+  <main class="container">
+    <header class="header">
+      <div class="crown-hearts">
+        <span class="float-heart" style="--delay:0s">♥</span>
+        <span class="float-heart" style="--delay:0.4s">♥</span>
+        <span class="float-heart" style="--delay:0.8s">♥</span>
+      </div>
+      <h1 class="title">
+        <span class="name-ajith">Ajith</span>
+        <span class="amp">✦</span>
+        <span class="name-biyona">Biyona</span>
+      </h1>
+      <p class="tagline">Every second apart is a second closer to together</p>
+    </header>
+
+    <section class="next-visit-card glass-card">
+      <div class="nv-label">Next time together</div>
+      <div class="nv-date" id="nextVisitDisplay">—</div>
+      <div class="nv-location" id="nextVisitLocation">✈ Chicago, IL</div>
+    </section>
+
+    <section class="countdown-wrapper">
+      <div class="countdown">
+        <div class="unit">
+          <div class="flip-box">
+            <div class="value" id="days">00</div>
+          </div>
+          <div class="label">Days</div>
+        </div>
+        <div class="sep">:</div>
+        <div class="unit">
+          <div class="flip-box">
+            <div class="value" id="hours">00</div>
+          </div>
+          <div class="label">Hours</div>
+        </div>
+        <div class="sep">:</div>
+        <div class="unit">
+          <div class="flip-box">
+            <div class="value" id="minutes">00</div>
+          </div>
+          <div class="label">Minutes</div>
+        </div>
+        <div class="sep">:</div>
+        <div class="unit">
+          <div class="flip-box">
+            <div class="value" id="seconds">00</div>
+          </div>
+          <div class="label">Seconds</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visits-section">
+      <h2 class="section-title">Our Upcoming Moments Together</h2>
+      <div class="visits-grid" id="visitsGrid"></div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-card glass-card">
+        <div class="quote-mark">&ldquo;</div>
+        <p class="quote-text" id="quoteText">Loading your daily reminder…</p>
+        <div class="quote-close">&rdquo;</div>
+        <div class="quote-footer">— A reminder just for you, Biyona</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with ♥ from Albany, NY — crossing the miles for you</p>
+    </footer>
+  </main>
+
+  <div class="arrived-overlay" id="arrivedOverlay">
+    <div class="arrived-content">
+      <div class="arrived-emoji">🎉</div>
+      <h2>He's here!</h2>
+      <p>Ajith has arrived — enjoy every moment together 💕</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
